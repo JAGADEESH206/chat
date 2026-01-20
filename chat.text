@@ -1,0 +1,74 @@
+Great question, Jagadeesh 👍
+If you’ve opened a website and want to see or get its code (HTML, CSS, JS), here are the easiest ways in Google Chrome:
+
+🔹 1. View HTML Source Code
+
+This shows the raw HTML of the page.
+
+Method A:
+
+Right-click anywhere on the webpage
+
+Click View Page Source
+
+Method B (Shortcut):
+
+Press Ctrl + U (Windows)
+
+👉 This opens a new tab with the HTML code.
+
+🔹 2. Inspect HTML + CSS + JS (Recommended)
+
+This shows live code used by the page.
+
+Method:
+
+Right-click on any element (text, image, button)
+
+Click Inspect
+
+OR
+
+Press Ctrl + Shift + I
+
+👉 This opens Developer Tools:
+
+Elements tab → HTML + CSS
+
+Sources tab → JavaScript files
+
+Network tab → All loaded files (HTML, CSS, JS, images)
+
+🔹 3. Download Page Files (Basic Copy)
+
+To save a simple version of the site:
+
+Press Ctrl + S
+
+Choose Webpage, Complete
+
+Click Save
+
+👉 This downloads:
+
+HTML file
+
+A folder with CSS, JS, images
+
+🔹 Important Notes ⚠️
+
+You cannot get:
+
+Server-side code (PHP, Python, Node, etc.)
+
+Database code
+
+Only frontend code (HTML, CSS, JS) is visible.
+
+🔹 If you tell me:
+
+The website URL
+
+What you want exactly (HTML only? full UI? specific section?)
+
+I can guide you step-by-step 😊
